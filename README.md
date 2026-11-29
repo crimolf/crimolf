@@ -1,7 +1,7 @@
-# Hey, I'm Alessandro 👋
+# Hey 👋
 
-**Fullstack developer** based in Verona, Italy.  
-I build web applications, from microservices to side projects I ship end-to-end.
+I'm a **Backend developer** based in Verona, Italy.  
+I build web apps, from microservices to side projects.
 
 ---
 
